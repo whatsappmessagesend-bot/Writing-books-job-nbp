@@ -17,7 +17,7 @@ const SUPABASE_SECRET_KEY =
 
 const META_PIXEL_ID =
   process.env.META_PIXEL_ID ||
-  "1208033738561338";
+  "2255248558672981";
 
 const META_ACCESS_TOKEN =
   process.env.META_ACCESS_TOKEN;
@@ -26,7 +26,7 @@ const META_GRAPH_VERSION =
   process.env.META_GRAPH_VERSION || "v24.0";
 
 const META_EVENT_NAME =
-  process.env.META_EVENT_NAME || "Lead";
+  process.env.META_EVENT_NAME || "Subscribe";
 
 const APP_URL =
   process.env.APP_URL ||
